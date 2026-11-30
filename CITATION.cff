@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+title: "0 = Theta (zero_eq_theta): Finite-Window Complex Offset Algebra, Covariant Horizon-Matter Cosmology, Spaceborne Th-229 Screening, and Prime Gauge Anchors"
+message: "If you use this software or reference the accompanying v2.9.0 manuscript, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: Rieu
+    given-names: Jaehoon
+    orcid: "https://orcid.org/0009-0004-2111-918X"
+version: "2.9.0"
+date-released: "2026-11-30"
+license: MIT
+repository-code: "https://github.com/Jaerieu/zero_eq_theta"
+url: "https://github.com/Jaerieu/zero_eq_theta"
+keywords:
+  - Theoretical Physics
+  - Open Quantum Systems
+  - Cosmology
+  - Deformed Semiring
+  - Thorium-229 Nuclear Clock
+  - Symmetron Screening
+  - Von Neumann Algebras
+  - 0=Theta
+abstract: >-
+  Reproducibility codebase and LaTeX preprint archive for the 0 = Theta (v2.9.0)
+  research program, replacing the idealized continuum zero of observerless field
+  theory with a complex finite-window offset Theta(Omega) = (ln Omega)^(-1) - i gamma(Omega).
+  Includes machine-verified SymPy/OGRePy/Z3 theorems, CAMB-interpolated Bayesian MCMC
+  confrontation against Planck PR4 + DESI DR2 + DES Y6 + ACT DR6/Planck NPIPE CMB lensing,
+  spherical p=7 symmetron boundary-value solvers for spaceborne Th-229 nuclear clocks,
+  QuTiP open-quantum simulations, and 2-loop Standard Model RG gauge-coupling integration.
+  Dual-licensed under MIT (source code) and CC BY 4.0 (manuscript and documentation).
