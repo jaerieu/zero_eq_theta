@@ -3,7 +3,7 @@
   "version": "2.9.0",
   "upload_type": "software",
   "access_right": "open",
-  "license": "MIT",
+  "license": "mit",
   "description": "<p>Official source-code and manuscript reproducibility archive for <strong>0 = &Theta; (zero_eq_theta v2.9.0)</strong>: <em>Finite-Window Complex Offset Algebra: Covariant Horizon-Matter Cosmology, Spaceborne <sup>229</sup>Th Screening, Open-Quantum Dynamics, and Prime Gauge Anchors</em>.</p><p><strong>Dual-License Policy:</strong> All software source code, numerical solvers, and automated test suites (<code>src/</code>, <code>tests/</code>, <code>scripts/</code>, <code>notebooks/</code>) are licensed under the <strong>MIT License</strong> (<code>LICENSE</code>). All academic manuscripts, mathematical proofs, verification documentation, and figures (<code>paper/</code>, <code>docs/</code>) are licensed under the <strong>Creative Commons Attribution 4.0 International License (CC BY 4.0)</strong> (<code>LICENSE-DOCS</code>).</p><p><strong>Scope &amp; Verification:</strong> Includes six machine-verified algebraic and PDE theorems (SymPy, OGRePy, and Microsoft Z3 SMT), five quantitative physical gates (covariant Unimodular + Brown&ndash;Kucha&#345; master action, CAMB-interpolated Planck PR4 + DESI DR2 + DES Y6 + ACT DR6/Planck NPIPE Bayesian MCMC, <em>p</em> = 7 symmetron spherical BVP and spaceborne <sup>229</sup>Th nuclear-clock orbital jump ratio, tripartite Lindblad open-quantum dynamics, and 2-loop Standard Model RG evolution from prime Galois Lie capacities), and an 18-pillar observational confrontation matrix.</p>",
   "creators": [
     {
@@ -24,17 +24,5 @@
     "Finite-Field Lie Algebras"
   ],
   "language": "eng",
-  "notes": "Dual-licensed archive: MIT License for software code (LICENSE) and CC BY 4.0 for academic manuscript and documentation (LICENSE-DOCS).",
-  "related_identifiers": [
-    {
-      "identifier": "https://github.com/Jaerieu/zero_eq_theta/tree/v2.9.0",
-      "relation": "isSupplementTo",
-      "scheme": "url"
-    },
-    {
-      "identifier": "https://orcid.org/0009-0004-2111-918X",
-      "relation": "isAuthoredBy",
-      "scheme": "url"
-    }
-  ]
+  "notes": "Dual-licensed archive: MIT License for software code (LICENSE) and CC BY 4.0 for academic manuscript and documentation (LICENSE-DOCS)."
 }
