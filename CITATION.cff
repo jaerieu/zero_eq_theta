@@ -7,6 +7,7 @@ authors:
     given-names: Jaehoon
     orcid: "https://orcid.org/0009-0004-2111-918X"
 version: "2.9.0"
+doi: "10.5281/zenodo.24689366"
 date-released: "2026-11-30"
 license: MIT
 repository-code: "https://github.com/Jaerieu/zero_eq_theta"

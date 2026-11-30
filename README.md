@@ -4,7 +4,7 @@
 [![Version](https://img.shields.io/badge/Release-v2.9.0-059669)](./pyproject.toml)
 [![License: MIT (Code)](https://img.shields.io/badge/Code_License-MIT-2563EB)](./LICENSE)
 [![License: CC BY 4.0 (Docs)](https://img.shields.io/badge/Docs_%26_Paper-CC_BY_4.0-7C3AED)](./LICENSE-DOCS)
-[![DOI](https://img.shields.io/badge/DOI-Zenodo_Pending_(v2.9.0)-64748B)](./.zenodo.json)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24689366.svg)](https://doi.org/10.5281/zenodo.24689366)
 
 **Finite-Window Modular Algebras, Prime Gauge Capacities, and Horizon Condensation: Deductive Foundations and Multi-Scale Observational Tests of the `0 = Θ` Framework**
 
@@ -119,7 +119,7 @@ See [`docs/VERIFICATION_REPORT_v2.9.md`](./docs/VERIFICATION_REPORT_v2.9.md) for
 
 ## Citation
 
-Once the Zenodo release archive is minted upon tagging `v2.9.0`, replace `10.5281/zenodo.XXXXXXX` below with the assigned Zenodo DOI:
+Permanently archived on CERN Zenodo (`v2.9.0` DOI: [`10.5281/zenodo.24689366`](https://doi.org/10.5281/zenodo.24689366) · Concept DOI: [`10.5281/zenodo.24689365`](https://doi.org/10.5281/zenodo.24689365)):
 
 ```bibtex
 @software{rieu_2026_zero_eq_theta_v290,
@@ -129,8 +129,8 @@ Once the Zenodo release archive is minted upon tagging `v2.9.0`, replace `10.528
   month        = nov,
   version      = {2.9.0},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.XXXXXXX},
-  url          = {https://github.com/Jaerieu/zero_eq_theta},
-  note         = {ORCID: 0009-0004-2111-918X. Dual-licensed under MIT (code) and CC BY 4.0 (manuscript and documentation).}
+  doi          = {10.5281/zenodo.24689366},
+  url          = {https://doi.org/10.5281/zenodo.24689366},
+  note         = {GitHub repository: https://github.com/Jaerieu/zero\_eq\_theta. ORCID: 0009-0004-2111-918X. Dual-licensed under MIT (code) and CC BY 4.0 (manuscript and documentation).}
 }
 ```
