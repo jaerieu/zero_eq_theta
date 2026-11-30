@@ -5,7 +5,7 @@ Concept DOI (all versions, always resolves to the latest): [10.5281/zenodo.24689
 
 ## [2.9.1] — 2026-11-30 (errata & metadata patch)
 
-No numerical results, code paths, or test expectations changed relative to v2.9.0.
+Version DOI: [10.5281/zenodo.24697977](https://doi.org/10.5281/zenodo.24697977). No numerical results, code paths, or test expectations changed relative to v2.9.0.
 
 ### Fixed
 - **Manuscript, Section IV** (`paper/main.tex`, `paper/PAPER_PREPRINT_v2.9.0_OFFICIAL_EN.md`): the text called $`\mu_7 = \bar{M}_{\mathrm{Pl}}7^{-48} = 6.635150 \times 10^{-14}\text{ eV}`$ the "vacuum mass" while quoting $`\lambda_{\mathrm{vac}} = 2102.91\text{ km}`$. It now states that $`\mu_7`$ is the bare mass and that $`\lambda_{\mathrm{vac}} = \hbar c/m_{\mathrm{vac}}`$ with $`m_{\mathrm{vac}} = \sqrt{2}\mu_7 = 9.383519 \times 10^{-14}\text{ eV}`$, consistent with the abstract.

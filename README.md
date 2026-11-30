@@ -120,7 +120,7 @@ See [`docs/VERIFICATION_REPORT_v2.9.md`](./docs/VERIFICATION_REPORT_v2.9.md) for
 
 ## Citation
 
-Permanently archived on CERN Zenodo. Please cite the **Concept DOI** [`10.5281/zenodo.24689365`](https://doi.org/10.5281/zenodo.24689365), which always resolves to the latest version (v2.9.0 version DOI: [`10.5281/zenodo.24689366`](https://doi.org/10.5281/zenodo.24689366); see [`CHANGELOG.md`](./CHANGELOG.md) for version history):
+Permanently archived on CERN Zenodo. Please cite the **Concept DOI** [`10.5281/zenodo.24689365`](https://doi.org/10.5281/zenodo.24689365), which always resolves to the latest version (version DOIs — v2.9.1: [`10.5281/zenodo.24697977`](https://doi.org/10.5281/zenodo.24697977), v2.9.0: [`10.5281/zenodo.24689366`](https://doi.org/10.5281/zenodo.24689366); see [`CHANGELOG.md`](./CHANGELOG.md) for version history):
 
 ```bibtex
 @software{rieu_2026_zero_eq_theta,
