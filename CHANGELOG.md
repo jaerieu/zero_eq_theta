@@ -3,6 +3,10 @@
 All notable changes to `zero_eq_theta` are documented here.
 Concept DOI (all versions, always resolves to the latest): [10.5281/zenodo.24689365](https://doi.org/10.5281/zenodo.24689365)
 
+## [Unreleased]
+
+- Added `scripts/make_social_figure.py` and `figures/social/ground_vs_orbit_prediction.png`: a one-panel summary figure (Earth symmetron BVP, ground vs. orbit Th-229 clock prediction) computed directly from `solve_earth_symmetron_bvp` / `compute_orbital_jump_invariant`. Reproduces the paper's values (h_unscreen ≈ 91–95 km, J = 39.85–40.38); no physics or test changes.
+
 ## [2.9.1] — 2026-11-30 (errata & metadata patch)
 
 Version DOI: [10.5281/zenodo.24697977](https://doi.org/10.5281/zenodo.24697977). No numerical results, code paths, or test expectations changed relative to v2.9.0.

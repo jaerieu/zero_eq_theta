@@ -61,6 +61,7 @@ zero_eq_theta/
 │   ├── PAPER_PREPRINT_v2.9.0_OFFICIAL_EN.md
 │   ├── fig1_stage2_mcmc_qutrit.png
 │   └── fig2_v290_synthesis_matrix.png
+├── figures/social/                     # One-panel summary figure (ground vs. orbit Th-229 clock prediction)
 ├── docs/
 │   └── VERIFICATION_REPORT_v2.9.md     # Environment manifest & full pytest verification log
 ├── src/zero_eq_theta/                  # Core Python package
