@@ -2,13 +2,6 @@ MIT License
 
 Copyright (c) 2026 Jaehoon Rieu (ORCID: 0009-0004-2111-918X)
 
-Note on Dual Licensing:
-This MIT License governs all software source code, scripts, notebooks, and test suites
-in this repository (`src/`, `tests/`, `scripts/`, `notebooks/`, `pyproject.toml`).
-All academic manuscripts, theoretical documentation, and figures (`paper/`, `docs/`)
-are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0);
-see `LICENSE-DOCS` for full terms.
-
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
