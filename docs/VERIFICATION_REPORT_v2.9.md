@@ -1,6 +1,6 @@
-# `0 = Θ` (`zero_eq_theta` v2.9.0) — Verification & Environment Report
+# `0 = Θ` (`zero_eq_theta` v2.9.1) — Verification & Environment Report
 
-- **Package / Release Version:** `zero-eq-theta` `2.9.0` (Git Tag: `v2.9.0`)
+- **Package / Release Version:** `zero-eq-theta` `2.9.1` (Git Tag: `v2.9.1`; initially verified at `v2.9.0`, re-verified at `v2.9.1` — see Section 4)
 - **Author:** Jaehoon Rieu ([ORCID: 0009-0004-2111-918X](https://orcid.org/0009-0004-2111-918X))
 - **Verification Date:** 2026-11-30
 - **Dual License:** MIT License (`LICENSE`, software source code) / CC BY 4.0 (`LICENSE-DOCS`, manuscript & documentation)
@@ -107,3 +107,27 @@ tests/test_v290_full_spectrum_and_quantum.py::test_remote_pilot_bayesian_mcmc_an
 | **Gate 4 — Open Quantum & Qutrits** | `test_phase3_quantum.py`, `test_v282_precision_and_deduction.py` | Global tripartite purity $`S_{\mathrm{vN}}(\Psi_{\mathrm{tot}}) = 0`$, equipotential cancellation (`< 1e-15`), Shi et al. (2023) 10-qubit fidelity ($`0.881`$), qutrit-to-qubit ratio $`\ln 2 / \ln 3 = 0.63092975`$ | **PASS** |
 | **Gate 5 — Prime Gauge RG** | `test_phase3_gauge.py`, `test_v282_precision_and_deduction.py` | Set-partition identity up to $`N = 10^6`$ (`0` mismatches), 2-loop SM RG with dynamic $`y_t(\mu)`$ reproducing $`\sin^2\hat{\theta}_W(M_Z), \alpha_3(M_Z), \alpha_2^{-1}(M_Z), \alpha_{\mathrm{EM}}^{-1}(M_Z)`$ within $`0.13\sigma\text{–}1.05\sigma`$ | **PASS** |
 | **Track C & 18-Pillar Synthesis** | `test_phase4_exploratory.py`, `test_v290_full_spectrum_and_quantum.py` | 18/18 observational pillars passed, coupled 1-loop Weinberg RGE ($`R_W = 0.77799`$, $`\Delta m_{31}^2 = 2.5266\times 10^{-3}\text{ eV}^2`$), `is_deductive_rh_proof == False` guardrail | **PASS** |
+
+---
+
+## 4. v2.9.1 Re-Verification (2026-11-30)
+
+`v2.9.1` is an errata & metadata patch (manuscript Section IV mass labelling, reference metadata, `LICENSE` text, DOI embedding, LaTeX build hygiene; see [`CHANGELOG.md`](../CHANGELOG.md)). No functional code under `src/`, `tests/`, or `scripts/` was modified (only the `__version__` string). The full suite was re-run in a fresh virtual environment after a clean `pip install -e . pytest`:
+
+```text
+$ python -m pytest -q
+........................................                                 [100%]
+40 passed
+```
+
+| Component | Version |
+| :--- | :--- |
+| Operating System | `Linux-6.18.57-x86_64-with-glibc2.39` (Ubuntu 24.04) |
+| Python | `3.12.16` |
+| `zero-eq-theta` | `2.9.1` |
+| `numpy` / `scipy` / `sympy` | `2.5.5` / `1.18.1` / `1.14.0` |
+| `z3-solver` / `OGRePy` / `camb` | `5.4.1.0` / `1.3.1` / `2.0.5` |
+| `emcee` / `qutip` / `mpmath` | `3.1.6` / `5.3.1` / `1.3.0` |
+| `primesieve` / `astropy` / `matplotlib` / `pytest` | `2.3.4` / `8.0.3` / `3.11.2` / `9.2.0` |
+
+**Result: 40 / 40 tests passed (exit code `0`).** Building `primesieve` from source requires the system library headers (`sudo apt-get install libprimesieve-dev` on Debian/Ubuntu).

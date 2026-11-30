@@ -1,9 +1,9 @@
 # Finite-Window Modular Algebras, Prime Gauge Capacities, and Horizon Condensation: Deductive Foundations and Multi-Scale Observational Tests of the $`0 = \Theta`$ Framework
 
 **Author**: Jaehoon Rieu ([ORCID: 0009-0004-2111-918X](https://orcid.org/0009-0004-2111-918X))  
-**Manuscript Version**: `v2.9.0`  
+**Manuscript Version**: `v2.9.1` (errata revision of `v2.9.0`)  
 **Subject Classifications**: `gr-qc` (Primary) · `astro-ph.CO` · `quant-ph` · `hep-ph` · `hep-th`  
-**License**: Manuscript & Figures under [CC BY 4.0](../LICENSE-DOCS) · Software Suite (`zero_eq_theta v2.9.0`) under [MIT License](../LICENSE)
+**License**: Manuscript & Figures under [CC BY 4.0](../LICENSE-DOCS) · Software Suite (`zero_eq_theta v2.9.1`) under [MIT License](../LICENSE)
 
 ---
 
@@ -304,7 +304,7 @@ To prevent any conflation between formally proven mathematics, zero-parameter ph
 
 ## Code, Data, and Reproducibility Availability
 
-All symbolic proof scripts (`SymPy`, `OGRePy`, `Microsoft Z3`), cosmological and spherical boundary-value ODE solvers (`SciPy`, `CAMB`, `emcee`), multi-partite open-quantum simulations (`QuTiP`), and the automated `pytest` verification suite for `zero_eq_theta` (`v2.9.0`) are openly archived at https://github.com/Jaerieu/zero_eq_theta and CERN Zenodo ([`doi:10.5281/zenodo.24689366`](https://doi.org/10.5281/zenodo.24689366)) under a dual-license policy (`MIT License` for software source code; `CC BY 4.0` for manuscript and documentation; author [ORCID: 0009-0004-2111-918X](https://orcid.org/0009-0004-2111-918X)).
+All symbolic proof scripts (`SymPy`, `OGRePy`, `Microsoft Z3`), cosmological and spherical boundary-value ODE solvers (`SciPy`, `CAMB`, `emcee`), multi-partite open-quantum simulations (`QuTiP`), and the automated `pytest` verification suite for `zero_eq_theta` (`v2.9.1`) are openly archived at https://github.com/Jaerieu/zero_eq_theta and CERN Zenodo ([`doi:10.5281/zenodo.24689365`](https://doi.org/10.5281/zenodo.24689365)) under a dual-license policy (`MIT License` for software source code; `CC BY 4.0` for manuscript and documentation; author [ORCID: 0009-0004-2111-918X](https://orcid.org/0009-0004-2111-918X)).
 
 ---
 

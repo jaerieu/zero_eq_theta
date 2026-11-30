@@ -1,10 +1,10 @@
-# `0 = Θ` (`zero_eq_theta` v2.9.0)
+# `0 = Θ` (`zero_eq_theta` v2.9.1)
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--2111--918X-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0004-2111-918X)
-[![Version](https://img.shields.io/badge/Release-v2.9.0-059669)](./pyproject.toml)
+[![Version](https://img.shields.io/badge/Release-v2.9.1-059669)](./pyproject.toml)
 [![License: MIT (Code)](https://img.shields.io/badge/Code_License-MIT-2563EB)](./LICENSE)
 [![License: CC BY 4.0 (Docs)](https://img.shields.io/badge/Docs_%26_Paper-CC_BY_4.0-7C3AED)](./LICENSE-DOCS)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24689366.svg)](https://doi.org/10.5281/zenodo.24689366)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24689365.svg)](https://doi.org/10.5281/zenodo.24689365)
 
 **Finite-Window Modular Algebras, Prime Gauge Capacities, and Horizon Condensation: Deductive Foundations and Multi-Scale Observational Tests of the `0 = Θ` Framework**
 
@@ -14,7 +14,7 @@
 
 ## Overview
 
-`zero_eq_theta` (`v2.9.0`) is the self-contained symbolic proof, numerical boundary-value solver, Bayesian MCMC, and open-quantum simulation suite accompanying the `0 = Θ` manuscript (`paper/main.tex`).
+`zero_eq_theta` (`v2.9.1`) is the self-contained symbolic proof, numerical boundary-value solver, Bayesian MCMC, and open-quantum simulation suite accompanying the `0 = Θ` manuscript (`paper/main.tex`).
 
 Starting from a globally pure tripartite Hilbert space $`\mathcal{H}_{\mathrm{total}} = \mathcal{H}_S \otimes \mathcal{H}_E \otimes \mathcal{H}_{\mathrm{hor}}`$ with vanishing direct system-horizon coupling ($`V_{S,\mathrm{hor}} \equiv 0`$), the framework replaces the observerless continuum zero with a causal finite-window complex offset
 
@@ -55,7 +55,7 @@ Verified symbolically via `SymPy`, tensorially via `OGRePy`, by finite-field enu
 
 ```text
 zero_eq_theta/
-├── paper/                              # Official v2.9.0 LaTeX/Markdown manuscript, PDF, and English figures
+├── paper/                              # Official v2.9 LaTeX/Markdown manuscript (file names kept from v2.9.0), PDF, and English figures
 │   ├── main.tex
 │   ├── PAPER_PREPRINT_v2.9.0_OFFICIAL_EN.pdf
 │   ├── PAPER_PREPRINT_v2.9.0_OFFICIAL_EN.md
@@ -76,6 +76,7 @@ zero_eq_theta/
 ├── notebooks/                          # Clean English Jupyter reproducibility notebook
 ├── results/                            # Reference JSON outputs from the verification pipelines
 ├── .zenodo.json                        # CERN Zenodo automated DOI metadata
+├── CHANGELOG.md                        # Version history (v2.9.0 → v2.9.1 errata)
 ├── CITATION.cff                        # GitHub Citation File Format (v1.2.0)
 ├── LICENSE                             # MIT License (software source code)
 ├── LICENSE-DOCS                        # CC BY 4.0 License (manuscript, documentation, figures)
@@ -119,18 +120,18 @@ See [`docs/VERIFICATION_REPORT_v2.9.md`](./docs/VERIFICATION_REPORT_v2.9.md) for
 
 ## Citation
 
-Permanently archived on CERN Zenodo (`v2.9.0` DOI: [`10.5281/zenodo.24689366`](https://doi.org/10.5281/zenodo.24689366) · Concept DOI: [`10.5281/zenodo.24689365`](https://doi.org/10.5281/zenodo.24689365)):
+Permanently archived on CERN Zenodo. Please cite the **Concept DOI** [`10.5281/zenodo.24689365`](https://doi.org/10.5281/zenodo.24689365), which always resolves to the latest version (v2.9.0 version DOI: [`10.5281/zenodo.24689366`](https://doi.org/10.5281/zenodo.24689366); see [`CHANGELOG.md`](./CHANGELOG.md) for version history):
 
 ```bibtex
-@software{rieu_2026_zero_eq_theta_v290,
+@software{rieu_2026_zero_eq_theta,
   author       = {Rieu, Jaehoon},
-  title        = {{0 = Theta (zero\_eq\_theta v2.9.0): Finite-Window Complex Offset Algebra, Covariant Horizon-Matter Cosmology, Spaceborne Th-229 Screening, and Prime Gauge Anchors}},
+  title        = {{0 = Theta (zero\_eq\_theta): Finite-Window Complex Offset Algebra, Covariant Horizon-Matter Cosmology, Spaceborne Th-229 Screening, and Prime Gauge Anchors}},
   year         = {2026},
   month        = nov,
-  version      = {2.9.0},
+  version      = {2.9.1},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.24689366},
-  url          = {https://doi.org/10.5281/zenodo.24689366},
+  doi          = {10.5281/zenodo.24689365},
+  url          = {https://doi.org/10.5281/zenodo.24689365},
   note         = {GitHub repository: https://github.com/Jaerieu/zero\_eq\_theta. ORCID: 0009-0004-2111-918X. Dual-licensed under MIT (code) and CC BY 4.0 (manuscript and documentation).}
 }
 ```

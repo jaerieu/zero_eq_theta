@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "zero-eq-theta"
-version = "2.9.0"
-description = "Reproducibility suite for 0 = Theta (v2.9.0): finite-window complex offset algebra, covariant cosmology, p=7 symmetron screening, open-quantum dynamics, and prime gauge anchors"
+version = "2.9.1"
+description = "Reproducibility suite for 0 = Theta (v2.9.1): finite-window complex offset algebra, covariant cosmology, p=7 symmetron screening, open-quantum dynamics, and prime gauge anchors"
 readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT AND CC-BY-4.0"
